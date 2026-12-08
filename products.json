@@ -42,5 +42,24 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1796104290679.jpg"
+ },
+ {
+  "code": "p1796740161170",
+  "name": "Лабуба и новинка",
+  "price": 400,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "На фото",
+    "stock": {
+     "Российская": 2
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1796740161170.jpg"
  }
 ]
