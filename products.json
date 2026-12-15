@@ -890,5 +890,66 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346957472.jpg"
+ },
+ {
+  "code": "p1797347288359",
+  "name": "Aegis Boost 3 (Предзаказ (4-5 дней, оплата при встречи))",
+  "price": 2800,
+  "cat": "💨 Подики",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "blacк",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "midnight gold",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "midnight red",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "rainbow purple",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "sapphire blue",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "silver",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "sunset red",
+    "stock": {
+     "Российская": 5
+    }
+   },
+   {
+    "name": "teal blue",
+    "stock": {
+     "Российская": 5
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797347288359.jpg"
  }
 ]
