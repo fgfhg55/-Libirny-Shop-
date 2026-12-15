@@ -370,5 +370,24 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797343833304.jpg"
+ },
+ {
+  "code": "p1797344286134",
+  "name": "Аккумулятор HG2 18650 3000мАч\n35А (шоколадка)",
+  "price": 250,
+  "cat": "💨 Подики",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "5",
+    "stock": {
+     "Российская": 5
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797344286134.jpg"
  }
 ]
