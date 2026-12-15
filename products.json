@@ -446,5 +446,24 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797345439742.jpg"
+ },
+ {
+  "code": "p1797345530108",
+  "name": "DOGSWILL 50mg - (без выбора вкуса - mix)",
+  "price": 400,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Предзаказ (4-5 дней оплата при встречи)",
+    "stock": {
+     "Российская": 5
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797345530108.jpg"
  }
 ]
