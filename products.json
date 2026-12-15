@@ -465,5 +465,30 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797345530108.jpg"
+ },
+ {
+  "code": "p1797345623179",
+  "name": "DRYMOST 25 mg - Green Mint",
+  "price": 400,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Предзаказ (4-5 дней",
+    "stock": {
+     "Российская": 100
+    }
+   },
+   {
+    "name": "оплата при встречи)",
+    "stock": {
+     "Российская": 100
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797345623179.jpg"
  }
 ]
