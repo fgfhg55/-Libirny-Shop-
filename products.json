@@ -740,5 +740,30 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346675477.jpg"
+ },
+ {
+  "code": "p1797346717698",
+  "name": "Испаритель Smoant Pasito 2/Knight 80 K2",
+  "price": 350,
+  "cat": "💨 Подики",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Предзаказ (4-5 дней",
+    "stock": {
+     "Российская": 100
+    }
+   },
+   {
+    "name": "оплата при встречи)",
+    "stock": {
+     "Российская": 100
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346717698.jpg"
  }
 ]
