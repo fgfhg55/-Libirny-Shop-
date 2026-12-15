@@ -621,5 +621,24 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346351519.jpg"
+ },
+ {
+  "code": "p1797346399375",
+  "name": "PODONKI & BLOOD - (без выбора вкуса - mix)",
+  "price": 400,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "PODONKI & BLOOD - (без выбора вкуса - mix)",
+    "stock": {
+     "Российская": 100
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346399375.jpg"
  }
 ]
