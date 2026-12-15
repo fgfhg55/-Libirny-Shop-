@@ -490,5 +490,30 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797345623179.jpg"
+ },
+ {
+  "code": "p1797345726749",
+  "name": "FEDRS Ice cool #10 (mint Hard) - Мята",
+  "price": 400,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "мята (Предзаказ (4-5 дней",
+    "stock": {
+     "Российская": 1
+    }
+   },
+   {
+    "name": "оплата при встречи))",
+    "stock": {
+     "Российская": 1
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797345726749.jpg"
  }
 ]
