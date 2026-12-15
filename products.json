@@ -138,5 +138,42 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797324652846.jpg"
+ },
+ {
+  "code": "p1797324796436",
+  "name": "D.L.T.A DOPAMINE 200 mg",
+  "price": 400,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Цитрус Панч",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Микс Ягод",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Мохито",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Ориджинал",
+    "stock": {
+     "Российская": 2
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797324796436.jpg"
  }
 ]
