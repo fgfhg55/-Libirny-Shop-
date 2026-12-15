@@ -546,5 +546,30 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346169076.jpg"
+ },
+ {
+  "code": "p1797346247564",
+  "name": "MONSTERVAPOR ICE (70mg) - Без выбора вкуса",
+  "price": 450,
+  "cat": "💧 Жижки",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Предзаказ (4-5 дней",
+    "stock": {
+     "Российская": 100
+    }
+   },
+   {
+    "name": "оплата при встречи)",
+    "stock": {
+     "Российская": 100
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797346247564.jpg"
  }
 ]
