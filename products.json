@@ -389,5 +389,24 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797344286134.jpg"
+ },
+ {
+  "code": "p1797344442669",
+  "name": "Картридж Voopoo Vmate 0.7 ом",
+  "price": 250,
+  "cat": "💨 Подики",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Предзаказ (4-5 дней оплата при встречи)",
+    "stock": {
+     "Российская": 10
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797344442669.jpg"
  }
 ]
