@@ -1617,5 +1617,24 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797576724624.jpg"
+ },
+ {
+  "code": "p1797576848364",
+  "name": "Картридж Vaporesso Xros 2ml 0.6ом\n(3.0 corex)",
+  "price": 350,
+  "cat": "💨 Подики",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Доставка 4-5 дней",
+    "stock": {
+     "Российская": 5
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797576848364.jpg"
  }
 ]
