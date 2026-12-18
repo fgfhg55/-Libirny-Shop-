@@ -1733,5 +1733,48 @@
    }
   ],
   "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797579782364.jpg"
+ },
+ {
+  "code": "p1797580024852",
+  "name": "GEEK PULSE 60000 — Предзаказ (4–5 дней, оплата при встрече)",
+  "price": 850,
+  "cat": "💨 Подики",
+  "street": "Российская",
+  "streets": [
+   "Российская"
+  ],
+  "flavors": [
+   {
+    "name": "Mexican Mango",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Pineapple Mango",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Sour Apple Ice",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Sour Fucking Fab",
+    "stock": {
+     "Российская": 2
+    }
+   },
+   {
+    "name": "Cool Mint",
+    "stock": {
+     "Российская": 2
+    }
+   }
+  ],
+  "img": "https://fgfhg55.github.io/-Libirny-Shop-/images/p1797580024852.jpg"
  }
 ]
